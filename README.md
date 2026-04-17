@@ -45,9 +45,6 @@
 | **Expected Timeline** | 2 Business Days |
 | **Tech Stack** | Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn |
 
-> 📧 **Issued by:** Divya Nair, Senior Business Analyst — Ola Ride Intelligence  
-> 📍 **Org:** Ola Cabs (ANI Technologies Pvt. Ltd.) | Bangalore, Karnataka
-
 ---
 
 ## 🎯 Business Context
