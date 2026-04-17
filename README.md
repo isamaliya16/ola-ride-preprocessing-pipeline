@@ -478,8 +478,7 @@ ola_ds_project_<your_name>/
 
 ## ⚠️ Disclaimer
 
-> **This is an academic simulation project.** The dataset is synthetically generated, modelled after patterns typical of Ola's Indian ride-hailing operations. No real Ola production or customer data is used. All insights derived are strictly for **educational and learning purposes**. The preprocessing architecture and pipeline structure followed here reflect industry-standard practices used by data science teams at ANI Technologies Pvt. Ltd.
-
+> **This is an academic simulation project.** The dataset is synthetically generated, modelled after patterns typical of Ola's Indian ride-hailing operations. No real Ola production or customer data is used. All insights derived are strictly for **educational and learning purposes**. 
 ---
 
 ## 👤 Author
